@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: linear-gradient(145deg, #667eea, #764ba2);
+  min-height: 100vh;
+  color: #f0f0f0;
+  line-height: 1.4;
+}
+
+
+input,
+textarea,
+select {
+
+  width: 20%;
+  padding: .3rem .5rem;
+  font-size: .90rem;
+  border: 1px solid rgba(255, 255, 255, .3);
+  border-radius: .4rem;
+  outline: none;
+  color: #111;
+  background: rgba(255, 255, 255, .95);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+  transition: .2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+
+  border-color: #a78bfa;
+  box-shadow: 0 4px 16px rgba(167, 139, 250, .4);
+  background: rgba(255, 255, 255, 1);
+}
+
+
+button {
+  margin-top: 10px;
+  padding: .4rem .8rem;
+  border-radius: .4rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #7f5af0, #5a3cf0);
+  color: #fefefe;
+  transition: .2s;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .12);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #c8c2d4, #5130ae);
+  transform: translateY(-1px);
+}
+
+.card {
+  background: rgba(255, 255, 255, .08);
+  border-radius: .8rem;
+  padding: .7rem;
+  color: #111;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+  backdrop-filter: blur(8px);
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .12);
+}
+
+h1,h2,h3 {
+  color: #1e038a;
+}
+
+p {
+  color: #f3ebeb;
+}
